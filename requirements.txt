@@ -1,0 +1,16 @@
+fastapi
+uvicorn[standard]
+aiofiles
+python-dotenv
+vosk
+gTTS
+transformers
+torch
+sentence-transformers
+langchain
+langchain-community
+faiss-cpu
+pypdf
+unstructured
+pydub
+huggingface_hub
